@@ -1248,7 +1248,7 @@
       "threshold-dial.webp",
       "threshold-needle.webp"
     ],
-    "revision": "d3e0f18c8c"
+    "revision": "674eb36dd0"
   },
   {
     "slug": "print-crop-anchor",
@@ -1261,5 +1261,41 @@
       "crop-anchor-frame.webp"
     ],
     "revision": "3795156db2"
+  },
+  {
+    "slug": "context-stamp",
+    "tag": "kitefold-context-stamp",
+    "name": "Context Stamp",
+    "group": "Actions",
+    "description": "Set a real local proof marker via an accessible context menu, keyboard or pointer.",
+    "art": [
+      "context-label.webp",
+      "context-stamp.webp"
+    ],
+    "revision": "214c604e77"
+  },
+  {
+    "slug": "print-zoom-lens",
+    "tag": "kitefold-print-zoom-lens",
+    "name": "Print Zoom Lens",
+    "group": "Ranges",
+    "description": "Inspect magnified portions of an original image using a real pointer and keyboard-controlled lens.",
+    "art": [
+      "zoom-print.webp",
+      "zoom-loupe.webp"
+    ],
+    "revision": "b7d168ed50"
+  },
+  {
+    "slug": "currency-label",
+    "tag": "kitefold-currency-label",
+    "name": "Currency Label",
+    "group": "Fields",
+    "description": "Format a sample numeric amount in local currency display styles without converting exchange rates.",
+    "art": [
+      "currency-ticket.webp",
+      "currency-pointer.webp"
+    ],
+    "revision": "6ac66fce0e"
   }
 ]
