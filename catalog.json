@@ -1658,5 +1658,41 @@
       "middle-ellipsis-grip.webp"
     ],
     "revision": "fd1a19cbd2"
+  },
+  {
+    "slug": "line-filter",
+    "tag": "kitefold-line-filter",
+    "name": "Line Filter",
+    "group": "Fields",
+    "description": "Filter actual editable text lines by a literal substring with optional case matching.",
+    "art": [
+      "line-filter-ledger.webp",
+      "line-filter-clip.webp"
+    ],
+    "revision": "96b38a06be"
+  },
+  {
+    "slug": "unread-pocket",
+    "tag": "kitefold-unread-pocket",
+    "name": "Unread Pocket",
+    "group": "Feedback",
+    "description": "Mark individual local sample notifications read or unread and filter the real list.",
+    "art": [
+      "unread-pocket-organizer.webp",
+      "unread-pocket-flap.webp"
+    ],
+    "revision": "ce7ca0b4e6"
+  },
+  {
+    "slug": "gradient-angle",
+    "tag": "kitefold-gradient-angle",
+    "name": "Gradient Angle",
+    "group": "Ranges",
+    "description": "Change actual CSS gradient direction and two selected ink colors.",
+    "art": [
+      "gradient-angle-print.webp",
+      "gradient-angle-grip.webp"
+    ],
+    "revision": "deb645597f"
   }
 ]
