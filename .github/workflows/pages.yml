@@ -23,7 +23,7 @@ jobs:
           node-version: '22'
       - run: node --test tests/*.test.mjs && node --check gallery.mjs
       - uses: actions/configure-pages@v5
-      - run: mkdir -p _site && cp index.html style.css gallery.mjs catalog.json _site/ && cp -r assets controls _site/
+      - run: mkdir -p _site && cp index.html style.css gallery.mjs catalog.json form.html form.mjs _site/ && cp -r assets controls _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
