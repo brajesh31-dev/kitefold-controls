@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains forty-five independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains forty-eight independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -55,6 +55,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Draft Archive | Explicit local persistence | Ticket seats in drawer |
 | Ink Blend | Digital color interpolation | Squeegee moves and swatch changes |
 | Number Ledger | Locale-aware number format | Tally stamp turns |
+| CSV Intake | Strict local CSV validation | Sheet seats in intake sleeve |
+| Letter Case | Text transformation | Type lever rotates |
+| Grid Folio | Actual responsive grid | Paper crossbar follows column count |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
