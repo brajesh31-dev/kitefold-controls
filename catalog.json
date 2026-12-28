@@ -287,5 +287,41 @@
       "measure-right.webp"
     ],
     "revision": "bdec298702"
+  },
+  {
+    "slug": "weekly-dispatch",
+    "tag": "kitefold-weekly-dispatch",
+    "name": "Weekly Dispatch",
+    "group": "Choices",
+    "description": "Mark recurring dispatch days; the paper accordion expands according to selected days.",
+    "art": [
+      "week-card.webp",
+      "week-fold.webp"
+    ],
+    "revision": "a81e48c772"
+  },
+  {
+    "slug": "edition-checklist",
+    "tag": "kitefold-edition-checklist",
+    "name": "Edition Checklist",
+    "group": "Choices",
+    "description": "Three independent tasks and a genuine mixed select-all checkbox move the paper clamp.",
+    "art": [
+      "checklist-cards.webp",
+      "checklist-clamp.webp"
+    ],
+    "revision": "48bd6ff193"
+  },
+  {
+    "slug": "pocket-allocation",
+    "tag": "kitefold-pocket-allocation",
+    "name": "Pocket Allocation",
+    "group": "Steppers",
+    "description": "Transfer a conserved eight units between paper pockets, with boundaries and undo.",
+    "art": [
+      "allocation-rail.webp",
+      "allocation-shuttle.webp"
+    ],
+    "revision": "47fc28dd50"
   }
 ]
