@@ -1802,5 +1802,41 @@
       "grayscale-proof-lens.webp"
     ],
     "revision": "67aca6b3c6"
+  },
+  {
+    "slug": "date-offset",
+    "tag": "kitefold-date-offset",
+    "name": "Date Offset",
+    "group": "Fields",
+    "description": "Add or subtract whole calendar days from a selected date using UTC arithmetic.",
+    "art": [
+      "date-offset-calendar.webp",
+      "date-offset-arrow.webp"
+    ],
+    "revision": "4ff520c625"
+  },
+  {
+    "slug": "temperature-convert",
+    "tag": "kitefold-temperature-convert",
+    "name": "Temperature Convert",
+    "group": "Steppers",
+    "description": "Convert entered Celsius or Fahrenheit temperatures with actual two-way formulas.",
+    "art": [
+      "temperature-convert-gauge.webp",
+      "temperature-convert-slider.webp"
+    ],
+    "revision": "d426f3e7a7"
+  },
+  {
+    "slug": "text-line-sort",
+    "tag": "kitefold-text-line-sort",
+    "name": "Text Line Sort",
+    "group": "Fields",
+    "description": "Sort actual editable lines by natural English text ordering without modifying source.",
+    "art": [
+      "text-line-sort-book.webp",
+      "text-line-sort-arrow.webp"
+    ],
+    "revision": "5a9f7945b9"
   }
 ]
