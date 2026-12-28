@@ -1032,7 +1032,7 @@
       "font-specimen-card.webp",
       "font-specimen-block.webp"
     ],
-    "revision": "a1274875c6"
+    "revision": "894f4cbb23"
   },
   {
     "slug": "wrap-proof",
@@ -1045,5 +1045,41 @@
       "wrap-proof-latch.webp"
     ],
     "revision": "03b213b194"
+  },
+  {
+    "slug": "print-exposure",
+    "tag": "kitefold-print-exposure",
+    "name": "Print Exposure",
+    "group": "Ranges",
+    "description": "Adjust actual image brightness and contrast on an original printed scene.",
+    "art": [
+      "exposure-print.webp",
+      "exposure-dial.webp"
+    ],
+    "revision": "ad6764b09a"
+  },
+  {
+    "slug": "paper-accordion",
+    "tag": "kitefold-paper-accordion",
+    "name": "Paper Accordion",
+    "group": "Disclosure",
+    "description": "A native exclusive details accordion opens and folds one print note at a time.",
+    "art": [
+      "accordion-book.webp",
+      "accordion-hinge.webp"
+    ],
+    "revision": "b023b63cef"
+  },
+  {
+    "slug": "duration-convert",
+    "tag": "kitefold-duration-convert",
+    "name": "Duration Convert",
+    "group": "Fields",
+    "description": "Convert bounded hours, minutes and seconds into exact aggregate seconds and decimal units.",
+    "art": [
+      "duration-ledger.webp",
+      "duration-hourglass.webp"
+    ],
+    "revision": "fb2fcf4521"
   }
 ]
