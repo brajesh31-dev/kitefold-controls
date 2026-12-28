@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains six independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains nine independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -16,6 +16,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Ticket Punch | Checkbox | Pass moves into paper punch |
 | Fold Count | Bounded 0–5 stepper | Receipt fan opens and closes |
 | Receipt Copy | Clipboard action | Duplicate unfolds only after success |
+| Ribbon Tabs | Keyboard tablist | Folded ribbon slides to selected panel |
+| Folded Disclosure | Native details | Gatefold opens and closes |
+| Address Guide | Email syntax validation | Seal settles on correct format |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
