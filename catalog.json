@@ -1550,5 +1550,41 @@
       "quote-nest-flag.webp"
     ],
     "revision": "0c06e8e459"
+  },
+  {
+    "slug": "multi-choice-limit",
+    "tag": "kitefold-multi-choice-limit",
+    "name": "Multi-choice Limit",
+    "group": "Choices",
+    "description": "Choose up to three actual travel notes, temporarily disabling extra unchecked choices at capacity.",
+    "art": [
+      "choice-limit-wallet.webp",
+      "choice-limit-ticket.webp"
+    ],
+    "revision": "3296aacb09"
+  },
+  {
+    "slug": "percentage-change",
+    "tag": "kitefold-percentage-change",
+    "name": "Percentage Change",
+    "group": "Steppers",
+    "description": "Calculate signed percentage change from a positive baseline with an actual moving needle.",
+    "art": [
+      "percentage-change-dial.webp",
+      "percentage-change-needle.webp"
+    ],
+    "revision": "11b6ef12b1"
+  },
+  {
+    "slug": "alt-text-preview",
+    "tag": "kitefold-alt-text-preview",
+    "name": "Alt Text Preview",
+    "group": "Fields",
+    "description": "Set the actual alternative text on an original postcard or mark it decorative.",
+    "art": [
+      "alt-text-postcard.webp",
+      "alt-text-hinge.webp"
+    ],
+    "revision": "c075da4f68"
   }
 ]
