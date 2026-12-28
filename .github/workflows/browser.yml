@@ -1,0 +1,27 @@
+name: Browser verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/browser.yml', 'tests/browser.mjs']
+permissions:
+  contents: read
+jobs:
+  matrix:
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [930, 390, 320]
+        motion: [no-preference, reduce]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      KITE_WIDTH: ${{ matrix.width }}
+      KITE_MOTION: ${{ matrix.motion }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: npm install --no-save --ignore-scripts --no-audit --no-fund playwright@1.58.2
+      - run: npx playwright install --with-deps --only-shell chromium
+      - run: node tests/browser.mjs
