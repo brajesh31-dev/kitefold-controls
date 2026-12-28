@@ -971,5 +971,41 @@
       "edition-code-disc.webp"
     ],
     "revision": "beb281a2bb"
+  },
+  {
+    "slug": "photo-turn",
+    "tag": "kitefold-photo-turn",
+    "name": "Photo Turn",
+    "group": "Actions",
+    "description": "Rotate an actual original print in reversible quarter turns.",
+    "art": [
+      "photo-turn-art.webp",
+      "photo-turn-arrow.webp"
+    ],
+    "revision": "1f5d499f8a"
+  },
+  {
+    "slug": "scroll-folio",
+    "tag": "kitefold-scroll-folio",
+    "name": "Scroll Folio",
+    "group": "Ranges",
+    "description": "A paper bookmark tracks the actual scroll position of a readable folio, and works in both directions.",
+    "art": [
+      "scroll-folio-roll.webp",
+      "scroll-folio-bookmark.webp"
+    ],
+    "revision": "4d8e3a1feb"
+  },
+  {
+    "slug": "quarter-calendar",
+    "tag": "kitefold-quarter-calendar",
+    "name": "Quarter Calendar",
+    "group": "Choices",
+    "description": "Choose a calendar quarter and an actual year to obtain exact calendar boundaries.",
+    "art": [
+      "quarter-calendar.webp",
+      "quarter-clip.webp"
+    ],
+    "revision": "03cbd6d5c3"
   }
 ]
