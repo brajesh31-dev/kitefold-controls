@@ -1007,5 +1007,43 @@
       "quarter-clip.webp"
     ],
     "revision": "03cbd6d5c3"
+  },
+  {
+    "slug": "postcard-carousel",
+    "tag": "kitefold-postcard-carousel",
+    "name": "Postcard Carousel",
+    "group": "Navigation",
+    "description": "Three original prints slide through an accessible, keyboard and pointer-swipe carousel.",
+    "art": [
+      "carousel-coast.webp",
+      "carousel-rail.webp",
+      "carousel-forest.webp",
+      "carousel-arrow.webp"
+    ],
+    "revision": "2c4476d651"
+  },
+  {
+    "slug": "font-specimen",
+    "tag": "kitefold-font-specimen",
+    "name": "Font Specimen",
+    "group": "Choices",
+    "description": "Apply actual serif, sans or monospace font stacks to editable sample text.",
+    "art": [
+      "font-specimen-card.webp",
+      "font-specimen-block.webp"
+    ],
+    "revision": "a1274875c6"
+  },
+  {
+    "slug": "wrap-proof",
+    "tag": "kitefold-wrap-proof",
+    "name": "Wrap Proof",
+    "group": "Switches",
+    "description": "Toggle actual line wrapping vs horizontal scrolling on editable proof text.",
+    "art": [
+      "wrap-proof-strip.webp",
+      "wrap-proof-latch.webp"
+    ],
+    "revision": "03b213b194"
   }
 ]
