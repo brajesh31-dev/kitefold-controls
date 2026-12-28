@@ -647,5 +647,41 @@
       "tooltip-bubble.webp"
     ],
     "revision": "29e826f5ee"
+  },
+  {
+    "slug": "aspect-frame",
+    "tag": "kitefold-aspect-frame",
+    "name": "Aspect Frame",
+    "group": "Choices",
+    "description": "Change the actual frame aspect ratio and crop a real paper landscape to fit.",
+    "art": [
+      "aspect-landscape.webp",
+      "aspect-bracket.webp"
+    ],
+    "revision": "586e0cb1d0"
+  },
+  {
+    "slug": "position-pin",
+    "tag": "kitefold-position-pin",
+    "name": "Position Pin",
+    "group": "Ranges",
+    "description": "Move the paper location pin to actual horizontal and vertical percentages.",
+    "art": [
+      "position-grid.webp",
+      "position-pin.webp"
+    ],
+    "revision": "19a4250ea2"
+  },
+  {
+    "slug": "receipt-subtotal",
+    "tag": "kitefold-receipt-subtotal",
+    "name": "Receipt Subtotal",
+    "group": "Fields",
+    "description": "Calculate a fictional sample receipt in exact integer cents from bounded quantities.",
+    "art": [
+      "subtotal-receipt.webp",
+      "subtotal-tab.webp"
+    ],
+    "revision": "981c26a02c"
   }
 ]
