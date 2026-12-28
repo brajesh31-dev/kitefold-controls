@@ -359,5 +359,41 @@
       "text-spool.webp"
     ],
     "revision": "5688ef9c13"
+  },
+  {
+    "slug": "dispatch-review",
+    "tag": "kitefold-dispatch-review",
+    "name": "Dispatch Review",
+    "group": "Actions",
+    "description": "Review a local draft in a native dialog, approve it with a moving seal, and undo.",
+    "art": [
+      "review-wallet.webp",
+      "review-seal.webp"
+    ],
+    "revision": "5a009b38bb"
+  },
+  {
+    "slug": "proof-timer",
+    "tag": "kitefold-proof-timer",
+    "name": "Proof Timer",
+    "group": "Progress",
+    "description": "A real pausable countdown moves paper grains through a cut-paper hourglass.",
+    "art": [
+      "timer-hourglass.webp",
+      "timer-grains.webp"
+    ],
+    "revision": "c538bee46b"
+  },
+  {
+    "slug": "weight-convert",
+    "tag": "kitefold-weight-convert",
+    "name": "Weight Convert",
+    "group": "Fields",
+    "description": "Convert grams and ounces without rounding the stored base mass; swap the paper weight between pans.",
+    "art": [
+      "convert-balance.webp",
+      "convert-weight.webp"
+    ],
+    "revision": "bdfcc46ab4"
   }
 ]
