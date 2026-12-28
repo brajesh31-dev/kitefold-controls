@@ -15,7 +15,7 @@ function manifest(name, exports, files, description) {
     repository: { type: 'git', url: 'git+' + repo + '.git' },
     homepage: live, bugs: { url: repo + '/issues' }, sideEffects: true,
     keywords: ['web-components', 'ui-controls', 'animation', 'zero-dependencies'],
-    exports, files };
+    exports, files, publishConfig: { registry: 'https://npm.pkg.github.com' } };
 }
 
 export async function preparePackages(output, { release = false, sourceRoot = root } = {}) {
@@ -46,7 +46,7 @@ export async function preparePackages(output, { release = false, sourceRoot = ro
     await shared(folder);
     await write(folder + '/index.mjs', source);
     await write(folder + '/README.md', '# ' + tag + '\n\nStandalone browser ES module. No runtime dependencies.\n\n' +
-      'After publication: `npm install ' + name + '`\n\n' +
+      'GitHub Packages (once verified): `npm install ' + name + ' --registry=https://npm.pkg.github.com`\n\n' +
       '```js\nimport "' + name + '";\n```\n\n```html\n<' + tag + '></' + tag + '>\n```\n\n' +
       '[Interaction demo](' + live + '#control-' + slug + ')\n');
     await write('umbrella/controls/' + filename, source);
@@ -56,7 +56,7 @@ export async function preparePackages(output, { release = false, sourceRoot = ro
   await putManifest('umbrella', manifest(umbrella, exports, ['index.mjs', 'controls', 'README.md', 'LICENSE', 'NOTICE.md'], 'Independent Kitefold workshop controls'));
   await shared('umbrella');
   await write('umbrella/index.mjs', 'export const controls = Object.freeze(' + JSON.stringify(list.map(x=>x.slug)) + ');\n');
-  await write('umbrella/README.md', '# Kitefold Controls\n\nAfter publication: `npm install ' + umbrella + '`.\n\nImport only the browser control you need (no runtime dependencies):\n\n```js\nimport "' + umbrella + '/' + list[0].slug + '";\n```\n\n[Gallery](' + live + ')\n');
+  await write('umbrella/README.md', '# Kitefold Controls\n\nGitHub Packages (once verified): `npm install ' + umbrella + ' --registry=https://npm.pkg.github.com`.\n\nImport only the browser control you need (no runtime dependencies):\n\n```js\nimport "' + umbrella + '/' + list[0].slug + '";\n```\n\n[Gallery](' + live + ')\n');
   await write('catalog.json', JSON.stringify({ releaseCandidate: release, target, version, controls: list, umbrella }, null, 2) + '\n');
   return { components: list.length, packageDirectories: list.length + 1, releaseCandidate: release };
 }
