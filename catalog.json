@@ -431,5 +431,41 @@
       "tree-hinge.webp"
     ],
     "revision": "3be377d83d"
+  },
+  {
+    "slug": "rail-split",
+    "tag": "kitefold-rail-split",
+    "name": "Rail Split",
+    "group": "Ranges",
+    "description": "Resize actual adjacent map and notes panels within a 25\u201375% split.",
+    "art": [
+      "split-panel.webp",
+      "split-rivet.webp"
+    ],
+    "revision": "77f19fb3f3"
+  },
+  {
+    "slug": "proof-rating",
+    "tag": "kitefold-proof-rating",
+    "name": "Proof Rating",
+    "group": "Choices",
+    "description": "A native radio rating stamps up to five stars; select and clear a real value.",
+    "art": [
+      "rating-strip.webp",
+      "rating-star.webp"
+    ],
+    "revision": "edc8ddeea3"
+  },
+  {
+    "slug": "edition-history",
+    "tag": "kitefold-edition-history",
+    "name": "Edition History",
+    "group": "Actions",
+    "description": "Commit a local title and undo or redo exact saved text; a new edit forks the history.",
+    "art": [
+      "history-ledger.webp",
+      "history-arrow.webp"
+    ],
+    "revision": "ff8c0cc863"
   }
 ]
