@@ -1,0 +1,2 @@
+# Accessibility
+Native checkbox/switch, range and radio inputs support keyboard and assistive technology. Visible focus is reflected on the artwork frame. Form-associated custom elements expose named values through ElementInternals and support form reset/disabled. Native states and text labels remain available with reduced motion. Test each added control's keyboard, pointer, interruption, reverse, narrow view and form data before release; no formal certification claimed.
