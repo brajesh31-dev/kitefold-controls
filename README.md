@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and fifty-six independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and fifty-nine independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -166,6 +166,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Query Label | Phrase, view, compact mode | Paper tie turns with compact mode |
 | Unit Price | Example total and quantity | Receipt pointer follows computed unit cost |
 | Text Highlight | Source text and literal phrase | Highlighter strip slides with match count |
+| File Size Units | Bytes and output unit | Clasp rotates as selected unit changes |
+| Text Join | Lines, delimiter and skip blanks | Paper ring rotates with delimiter |
+| Value Clamp | Minimum, value and maximum | Measuring grip follows bounded result |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
