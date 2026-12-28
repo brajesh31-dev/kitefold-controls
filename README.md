@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and fifty-nine independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and sixty-two independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -169,6 +169,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | File Size Units | Bytes and output unit | Clasp rotates as selected unit changes |
 | Text Join | Lines, delimiter and skip blanks | Paper ring rotates with delimiter |
 | Value Clamp | Minimum, value and maximum | Measuring grip follows bounded result |
+| Travel Time Slot | Available slot and visit duration | Clipped ticket seats at selected time |
+| Letter Spacing | Text and letter-spacing value | Paper caliper travels with letter spacing |
+| Route Plotter | Ordered waypoint selection | Paper pins change and plotted route reverses |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
