@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains seventy-five independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains seventy-eight independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -85,6 +85,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Print Bleed | Trim choice and 0–10mm bleed | Outer frame expands and spacer follows |
 | Paper Character Map | Editable text and symbols | Letterpress block follows selection |
 | Page Sequence | Page range syntax | Perforated tickets populate in order |
+| Master Check | Three native checkboxes plus master | Hinge follows none, partial or all |
+| Ordinal Label | Integer edition position | Index marker follows formatted value |
+| Print Density | Pixel dimensions and PPI | Brass knob tracks print density |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
