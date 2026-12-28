@@ -1694,5 +1694,41 @@
       "gradient-angle-grip.webp"
     ],
     "revision": "deb645597f"
+  },
+  {
+    "slug": "text-normalize",
+    "tag": "kitefold-text-normalize",
+    "name": "Text Normalize",
+    "group": "Fields",
+    "description": "Trim edge whitespace or collapse whitespace in actual editable sample text without modifying the original.",
+    "art": [
+      "text-normalize-tag.webp",
+      "text-normalize-fold.webp"
+    ],
+    "revision": "de09a4f1f5"
+  },
+  {
+    "slug": "field-swap",
+    "tag": "kitefold-field-swap",
+    "name": "Field Swap",
+    "group": "Actions",
+    "description": "Atomically interchange two editable local route field values and reverse with the same action.",
+    "art": [
+      "field-swap-book.webp",
+      "field-swap-arrow.webp"
+    ],
+    "revision": "1b7f3b3f0a"
+  },
+  {
+    "slug": "radius-preview",
+    "tag": "kitefold-radius-preview",
+    "name": "Radius Preview",
+    "group": "Ranges",
+    "description": "Adjust a real image corner-radius property on an original paper mountain print.",
+    "art": [
+      "radius-preview-print.webp",
+      "radius-preview-frame.webp"
+    ],
+    "revision": "54def1643f"
   }
 ]
