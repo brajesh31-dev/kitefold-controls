@@ -250,5 +250,42 @@
       "postal-ring.webp"
     ],
     "revision": "1d132bd128"
+  },
+  {
+    "slug": "edition-pagination",
+    "tag": "kitefold-edition-pagination",
+    "name": "Edition Pagination",
+    "group": "Navigation",
+    "description": "Browse nine print records three at a time; a folded corner turns with each real page.",
+    "art": [
+      "edition-stack.webp",
+      "edition-flap.webp"
+    ],
+    "revision": "d9eab2ec8f"
+  },
+  {
+    "slug": "compartment-filter",
+    "tag": "kitefold-compartment-filter",
+    "name": "Compartment Filter",
+    "group": "Choices",
+    "description": "Pull one or more compartment cords to filter real workshop records; clear restores all.",
+    "art": [
+      "compartment-tray.webp",
+      "compartment-cord.webp"
+    ],
+    "revision": "680d968711"
+  },
+  {
+    "slug": "measure-span",
+    "tag": "kitefold-measure-span",
+    "name": "Measure Span",
+    "group": "Ranges",
+    "description": "Two independent native sliders set a bounded span and drive paper measuring jaws.",
+    "art": [
+      "measure-ruler.webp",
+      "measure-left.webp",
+      "measure-right.webp"
+    ],
+    "revision": "0be04002d8"
   }
 ]
