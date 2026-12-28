@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains ninety-nine independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and two independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -109,6 +109,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | ISO Week Ticket | Calendar date | Folded day marker moves across the week |
 | Fold Layout | Sheet width and fold choice | Actual panels fold in reverse or open |
 | Line Number Proof | Multiline text and number toggle | Paper margin tab reveals line numbers |
+| Three-Line Clamp | Line limit and expansion | Folded pull tab reverses as paragraph expands |
+| Ink RGB Mixer | Three native channel ranges | Paper color sample changes with channel values |
+| Number Base Converter | Input base and whole number | Ledger conversion arrow settles when valid |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
