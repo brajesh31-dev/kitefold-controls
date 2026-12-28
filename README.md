@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and thirty-two independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and thirty-five independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -142,6 +142,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Multi-choice Limit | Up to three selected values | Clipped tickets slide into the wallet pockets |
 | Percentage Change | Original and new numeric values | Needle moves with increase or decrease |
 | Alt Text Preview | Editable alt value and decorative toggle | Hinge folds for decorative mode |
+| Round Increment | Value, rounding increment and direction | Seal seats on a valid rounded result |
+| List Semantics | Bullets, numbers or alphabetic letters | Journal marker slides as list structure changes |
+| Padding Axis | Independent inline and block padding | Paper slider follows the horizontal padding |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
