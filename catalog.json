@@ -1730,5 +1730,41 @@
       "radius-preview-frame.webp"
     ],
     "revision": "54def1643f"
+  },
+  {
+    "slug": "numeric-step-validation",
+    "tag": "kitefold-numeric-step-validation",
+    "name": "Numeric Step Validation",
+    "group": "Fields",
+    "description": "Validate a native numeric input against the selected step and actual bounded range.",
+    "art": [
+      "numeric-step-tag.webp",
+      "numeric-step-stamp.webp"
+    ],
+    "revision": "a08a9fcfa2"
+  },
+  {
+    "slug": "column-visibility",
+    "tag": "kitefold-column-visibility",
+    "name": "Column Visibility",
+    "group": "Layout",
+    "description": "Toggle actual optional table columns while preserving the essential route column.",
+    "art": [
+      "column-visibility-ledger.webp",
+      "column-visibility-flap.webp"
+    ],
+    "revision": "70deabc917"
+  },
+  {
+    "slug": "sticky-list-header",
+    "tag": "kitefold-sticky-list-header",
+    "name": "Sticky List Header",
+    "group": "Switches",
+    "description": "Toggle an actual sticky heading in an independently scrollable local sample list.",
+    "art": [
+      "sticky-list-pad.webp",
+      "sticky-list-tab.webp"
+    ],
+    "revision": "2880148004"
   }
 ]
