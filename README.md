@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and eight independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and eleven independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -118,6 +118,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Context Stamp | Local proof stamp menu | Physical stamp settles after choosing a marker |
 | Print Zoom Lens | Two focal coordinates | Actual magnified detail pans in the lens |
 | Currency Label | Amount and currency format | Copper pointer rotates on currency selection |
+| Folding Tabs | Selected tab and tab order | Index grip follows selected tab |
+| Field Mask | Two letters and four digits | Stamp seats only on complete valid format |
+| Pointer Distance | Four coordinate values | Original pins and measuring line update actual distance |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
