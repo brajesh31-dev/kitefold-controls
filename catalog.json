@@ -539,5 +539,41 @@
       "number-stamp.webp"
     ],
     "revision": "ceb6e244c1"
+  },
+  {
+    "slug": "csv-intake",
+    "tag": "kitefold-csv-intake",
+    "name": "CSV Intake",
+    "group": "Files",
+    "description": "Validate up to five local CSV records and preserve prior records if import fails.",
+    "art": [
+      "csv-sleeve.webp",
+      "csv-sheet.webp"
+    ],
+    "revision": "601f72c677"
+  },
+  {
+    "slug": "letter-case",
+    "tag": "kitefold-letter-case",
+    "name": "Letter Case",
+    "group": "Fields",
+    "description": "Transform actual text to upper, lower or title case on a folded specimen.",
+    "art": [
+      "case-letter.webp",
+      "case-lever.webp"
+    ],
+    "revision": "7c4f37e59e"
+  },
+  {
+    "slug": "grid-folio",
+    "tag": "kitefold-grid-folio",
+    "name": "Grid Folio",
+    "group": "Ranges",
+    "description": "Resize a real four-record grid to one, two, three or four columns.",
+    "art": [
+      "grid-folio.webp",
+      "grid-crossbar.webp"
+    ],
+    "revision": "d81857678a"
   }
 ]
