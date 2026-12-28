@@ -106,5 +106,41 @@
       "address-seal.webp"
     ],
     "revision": "64d2ea959f"
+  },
+  {
+    "slug": "postmark-progress",
+    "tag": "kitefold-postmark-progress",
+    "name": "Postmark Progress",
+    "group": "Progress",
+    "description": "Five postal marks appear as actual progress grows; the stamp returns when progress is reversed.",
+    "art": [
+      "postmark-strip.webp",
+      "postmark-stamp.webp"
+    ],
+    "revision": "72451ccd01"
+  },
+  {
+    "slug": "parcel-intake",
+    "tag": "kitefold-parcel-intake",
+    "name": "Parcel Intake",
+    "group": "Files",
+    "description": "Choose or drop a real local attachment; the tag seats in the parcel only when accepted.",
+    "art": [
+      "parcel-box.webp",
+      "parcel-tag.webp"
+    ],
+    "revision": "c2a9c9565c"
+  },
+  {
+    "slug": "paper-trail-search",
+    "tag": "kitefold-paper-trail-search",
+    "name": "Paper Trail Search",
+    "group": "Fields",
+    "description": "A paper lens guides a real searchable index, highlighting matching record text and reset.",
+    "art": [
+      "index-card.webp",
+      "index-lens.webp"
+    ],
+    "revision": "734f8c98dd"
   }
 ]
