@@ -467,5 +467,41 @@
       "history-arrow.webp"
     ],
     "revision": "59ae8928c0"
+  },
+  {
+    "slug": "itinerary-steps",
+    "tag": "kitefold-itinerary-steps",
+    "name": "Itinerary Steps",
+    "group": "Navigation",
+    "description": "Complete a three-stage itinerary with actual prerequisite review and reversible steps.",
+    "art": [
+      "steps-fold.webp",
+      "steps-arrow.webp"
+    ],
+    "revision": "9d70e37a0a"
+  },
+  {
+    "slug": "reading-loupe",
+    "tag": "kitefold-reading-loupe",
+    "name": "Reading Loupe",
+    "group": "Ranges",
+    "description": "Magnify real sample text from 100\u2013250% inside a paper lens.",
+    "art": [
+      "loupe-case.webp",
+      "loupe-ring.webp"
+    ],
+    "revision": "6fa4ef44ad"
+  },
+  {
+    "slug": "receipt-queue",
+    "tag": "kitefold-receipt-queue",
+    "name": "Receipt Queue",
+    "group": "Navigation",
+    "description": "Select and reorder actual receipt records using action buttons or focused Alt+arrow keys.",
+    "art": [
+      "queue-envelope.webp",
+      "queue-tab.webp"
+    ],
+    "revision": "5620084b60"
   }
 ]
