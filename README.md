@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains eighty-seven independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains ninety independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -97,6 +97,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Postcard Carousel | Current postcard | Printed cards move in a reversible track |
 | Font Specimen | Font family and sample | Letterpress block seats on selected family |
 | Wrap Proof | Wrap toggle and text | Paper seam latch reverses as lines wrap |
+| Print Exposure | Two native exposure ranges | Sun aperture turns as exposure changes |
+| Paper Accordion | Exclusive disclosure sections | Hinge rotates with actual open state |
+| Duration Convert | Hours, minutes, seconds | Paper hourglass turns with duration |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
