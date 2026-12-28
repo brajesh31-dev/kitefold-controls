@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains twenty-seven independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains thirty independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -37,6 +37,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Weekly Dispatch | Recurring day selection | Paper accordion expands |
 | Edition Checklist | Tri-state task selection | Clamp seats on completion |
 | Pocket Allocation | Conserved unit transfer | Shuttle travels between pockets |
+| Clock Ticket | Native time entry | Real clock hands follow chosen time |
+| Shortcut Design | Modifier/key choice | Paper lightning aligns with valid chord |
+| Text Measure | Character limit | Tape spool measures caption |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
