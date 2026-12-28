@@ -142,5 +142,41 @@
       "index-lens.webp"
     ],
     "revision": "734f8c98dd"
+  },
+  {
+    "slug": "route-crumbs",
+    "tag": "kitefold-route-crumbs",
+    "name": "Route Crumbs",
+    "group": "Navigation",
+    "description": "Navigate a real nested workshop tree, moving the paper guide and returning through breadcrumbs.",
+    "art": [
+      "route-ribbon.webp",
+      "route-pennant.webp"
+    ],
+    "revision": "76e6de69d5"
+  },
+  {
+    "slug": "paper-seal-hold",
+    "tag": "kitefold-paper-seal-hold",
+    "name": "Paper Seal Hold",
+    "group": "Actions",
+    "description": "Hold the paper press for 1.2 seconds, release early to cancel, then undo a completed local seal.",
+    "art": [
+      "hold-press.webp",
+      "hold-certificate.webp"
+    ],
+    "revision": "5312cc72b8"
+  },
+  {
+    "slug": "date-ticket",
+    "tag": "kitefold-date-ticket",
+    "name": "Date Ticket",
+    "group": "Fields",
+    "description": "Native date entry and bounded previous/next day controls move the ticket pointer.",
+    "art": [
+      "date-ticket.webp",
+      "date-pointer.webp"
+    ],
+    "revision": "f2996c0722"
   }
 ]
