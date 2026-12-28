@@ -1116,6 +1116,42 @@
       "combo-tag.webp",
       "combo-pointer.webp"
     ],
-    "revision": "334ba32c86"
+    "revision": "c929337d4b"
+  },
+  {
+    "slug": "photo-fit",
+    "tag": "kitefold-photo-fit",
+    "name": "Photo Fit",
+    "group": "Choices",
+    "description": "Apply real contain, cover or fill object-fit modes inside a portrait print mount.",
+    "art": [
+      "photo-fit-landscape.webp",
+      "photo-fit-frame.webp"
+    ],
+    "revision": "501f42681b"
+  },
+  {
+    "slug": "word-ledger",
+    "tag": "kitefold-word-ledger",
+    "name": "Word Ledger",
+    "group": "Fields",
+    "description": "Count locale-aware words, sentences and nonblank lines in editable copy.",
+    "art": [
+      "word-ledger-sheet.webp",
+      "word-ledger-tab.webp"
+    ],
+    "revision": "7d683bd193"
+  },
+  {
+    "slug": "print-scale-gauge",
+    "tag": "kitefold-print-scale-gauge",
+    "name": "Print Scale Gauge",
+    "group": "Ranges",
+    "description": "Compute both output dimensions at a uniform print scale from 25 to 200 percent.",
+    "art": [
+      "print-scale-ruler.webp",
+      "print-scale-clamp.webp"
+    ],
+    "revision": "2353c3a71c"
   }
 ]
