@@ -1442,5 +1442,41 @@
       "slug-preview-stamp.webp"
     ],
     "revision": "91ac7d302b"
+  },
+  {
+    "slug": "modulo-wheel",
+    "tag": "kitefold-modulo-wheel",
+    "name": "Modulo Wheel",
+    "group": "Steppers",
+    "description": "Calculate a nonnegative integer remainder on a six-position paper dial.",
+    "art": [
+      "modulo-wheel-board.webp",
+      "modulo-wheel-marker.webp"
+    ],
+    "revision": "919dcc355e"
+  },
+  {
+    "slug": "set-overlap",
+    "tag": "kitefold-set-overlap",
+    "name": "Set Overlap",
+    "group": "Fields",
+    "description": "Compare two local comma-separated lists with unique shared and exclusive terms.",
+    "art": [
+      "set-overlap-pocket.webp",
+      "set-overlap-clip.webp"
+    ],
+    "revision": "b8923c599f"
+  },
+  {
+    "slug": "paragraph-indent",
+    "tag": "kitefold-paragraph-indent",
+    "name": "Paragraph Indent",
+    "group": "Ranges",
+    "description": "Adjust real first-line paragraph indentation and inspect live text flow.",
+    "art": [
+      "paragraph-indent-cover.webp",
+      "paragraph-indent-seal.webp"
+    ],
+    "revision": "18d45cfc36"
   }
 ]
