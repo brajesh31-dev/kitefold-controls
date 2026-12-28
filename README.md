@@ -6,7 +6,9 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and sixty-two independently usable controls.
+**162 independently usable controls** · 328 original WebP assets · [v0.1.0 release](https://github.com/brajesh31-dev/kitefold-controls/releases/tag/v0.1.0).
+
+[Complete package installation index](docs/install.md) · [Package architecture](docs/packages.md)
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -180,7 +182,18 @@ Each standalone browser module includes its own original WebP data, styles and n
 <script type="module" src="./controls/latch.mjs"></script>
 <kitefold-latch name="ready"></kitefold-latch>
 ```
-Source modules are available directly while the library is under development. Individual and umbrella npm command names are documented when verified registry packages exist; no npm publication is currently claimed.
+All 162 individual packages and the umbrella package were verified in GitHub Packages. Configure the project scope, then install the exact component you need:
+
+```ini
+@brajesh31-dev:registry=https://npm.pkg.github.com
+```
+
+```sh
+npm install @brajesh31-dev/kitefold-latch
+npm install @brajesh31-dev/kitefold-controls
+```
+
+[All 162 individual install commands](docs/install.md). These are GitHub Packages installations; npmjs.org has not been staged or published.
 
 Run `node --test tests/*.test.mjs`; serve locally with `python3 -m http.server 8000`.
 
@@ -196,4 +209,4 @@ flowchart LR
 Each control uses an independent browser ES module in controls/. Assets/ retains original optimized source art. Gallery and catalogue are separate from standalone controls.
 
 ## Release
-GitHub Pages via Actions. No registry publication until all 162 source controls, browser checks, package integrity and actual registry verification pass. MIT original source code.
+GitHub Pages via Actions. [Release v0.1.0](https://github.com/brajesh31-dev/kitefold-controls/releases/tag/v0.1.0) contains 163 installable archives and SHA256SUMS. [Release verification](https://github.com/brajesh31-dev/kitefold-controls/actions/runs/52369696384) passed all six desktop/mobile and motion configurations, clean-installed all 163 archives, checked zero runtime dependencies, and verified each GitHub registry version against the exact archive SHA512. MIT original source code. The tagged archives are immutable.
