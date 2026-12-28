@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and twenty-six independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and twenty-nine independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -136,6 +136,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Border Proof | Thickness and style | Measuring grip slides as the border thickens |
 | Text Direction | LTR, RTL or auto direction | Paper arrow slides with the resolved direction |
 | Map Distance | Millimetres and map ratio | Route indicator advances along the illustrated map |
+| Local Draft Lock | Editable or read-only | Illustrated latch seats and releases |
+| Alpha Ink | Opacity and background | Ink fills the illustrated port |
+| Quote Nest | Quote depth zero through three | Bookmark descends to the selected depth |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
