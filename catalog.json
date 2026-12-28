@@ -719,5 +719,41 @@
       "typeset-tab.webp"
     ],
     "revision": "bee72465e2"
+  },
+  {
+    "slug": "print-imposition",
+    "tag": "kitefold-print-imposition",
+    "name": "Print Imposition",
+    "group": "Fields",
+    "description": "Calculate actual sheet count and unused page positions for single-side, duplex or folded booklet layouts.",
+    "art": [
+      "imposition-sheets.webp",
+      "imposition-clip.webp"
+    ],
+    "revision": "7c6a3dbef3"
+  },
+  {
+    "slug": "keyword-ribbon",
+    "tag": "kitefold-keyword-ribbon",
+    "name": "Keyword Ribbon",
+    "group": "Fields",
+    "description": "Highlight every literal case-insensitive match within a local sample proof.",
+    "art": [
+      "keyword-proof.webp",
+      "keyword-strip.webp"
+    ],
+    "revision": "305096daf0"
+  },
+  {
+    "slug": "fold-fraction",
+    "tag": "kitefold-fold-fraction",
+    "name": "Fold Fraction",
+    "group": "Fields",
+    "description": "Reduce signed integer fractions with a real Euclidean greatest common divisor.",
+    "art": [
+      "fraction-tickets.webp",
+      "fraction-arrow.webp"
+    ],
+    "revision": "4dcebd77dd"
   }
 ]
