@@ -611,5 +611,41 @@
       "transfer-shuttle.webp"
     ],
     "revision": "536fd9b8e1"
+  },
+  {
+    "slug": "direction-dial",
+    "tag": "kitefold-direction-dial",
+    "name": "Direction Dial",
+    "group": "Ranges",
+    "description": "Rotate an actual paper compass needle through 0\u2013360 degrees with a native range.",
+    "art": [
+      "direction-rose.webp",
+      "direction-needle.webp"
+    ],
+    "revision": "bbd7aa64a0"
+  },
+  {
+    "slug": "zone-tags",
+    "tag": "kitefold-zone-tags",
+    "name": "Zone Tags",
+    "group": "Fields",
+    "description": "Show two selected time zones for the same explicitly UTC instant.",
+    "art": [
+      "zone-tags.webp",
+      "zone-flag.webp"
+    ],
+    "revision": "1b95b054f2"
+  },
+  {
+    "slug": "note-tooltip",
+    "tag": "kitefold-note-tooltip",
+    "name": "Note Tooltip",
+    "group": "Disclosure",
+    "description": "A folding hint opens on focus, hover or tap and dismisses with Escape.",
+    "art": [
+      "tooltip-note.webp",
+      "tooltip-bubble.webp"
+    ],
+    "revision": "29e826f5ee"
   }
 ]
