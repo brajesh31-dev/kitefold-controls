@@ -1586,5 +1586,41 @@
       "alt-text-hinge.webp"
     ],
     "revision": "c075da4f68"
+  },
+  {
+    "slug": "round-increment",
+    "tag": "kitefold-round-increment",
+    "name": "Round Increment",
+    "group": "Steppers",
+    "description": "Round an actual nonnegative numeric value to a chosen increment, nearest, up or down.",
+    "art": [
+      "round-increment-ticket.webp",
+      "round-increment-seal.webp"
+    ],
+    "revision": "b29172be34"
+  },
+  {
+    "slug": "list-semantics",
+    "tag": "kitefold-list-semantics",
+    "name": "List Semantics",
+    "group": "Choices",
+    "description": "Switch a real HTML list among unordered, numbered and alphabetic styles.",
+    "art": [
+      "list-semantics-journal.webp",
+      "list-semantics-tab.webp"
+    ],
+    "revision": "e93ccf103c"
+  },
+  {
+    "slug": "padding-axis",
+    "tag": "kitefold-padding-axis",
+    "name": "Padding Axis",
+    "group": "Ranges",
+    "description": "Control actual inline and block padding independently on an illustrated proof.",
+    "art": [
+      "padding-axis-print.webp",
+      "padding-axis-grip.webp"
+    ],
+    "revision": "a7edbad122"
   }
 ]
