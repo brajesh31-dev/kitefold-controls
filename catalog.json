@@ -1153,5 +1153,41 @@
       "print-scale-clamp.webp"
     ],
     "revision": "2353c3a71c"
+  },
+  {
+    "slug": "iso-week-ticket",
+    "tag": "kitefold-iso-week-ticket",
+    "name": "ISO Week Ticket",
+    "group": "Fields",
+    "description": "Calculate actual ISO week-year and exact Monday to Sunday boundaries from a selected date.",
+    "art": [
+      "iso-week-tag.webp",
+      "iso-week-pointer.webp"
+    ],
+    "revision": "7823fe0c7d"
+  },
+  {
+    "slug": "fold-layout",
+    "tag": "kitefold-fold-layout",
+    "name": "Fold Layout",
+    "group": "Choices",
+    "description": "Calculate equal print panel widths and preview flat or folded paper in the chosen arrangement.",
+    "art": [
+      "fold-layout-sheet.webp",
+      "fold-layout-clamp.webp"
+    ],
+    "revision": "8d22ec6578"
+  },
+  {
+    "slug": "line-number-proof",
+    "tag": "kitefold-line-number-proof",
+    "name": "Line Number Proof",
+    "group": "Switches",
+    "description": "Display actual text lines with native toggle for line numbering and editable source.",
+    "art": [
+      "line-proof-sheet.webp",
+      "line-proof-tab.webp"
+    ],
+    "revision": "8d949e138b"
   }
 ]
