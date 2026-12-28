@@ -1,0 +1,2 @@
+# Package preparation
+Every control is one self-contained ES module. Use `node scripts/prepare-packages.mjs NEW_DIRECTORY` to materialize local individual and umbrella package source; this does not publish or claim registry availability. The `--release` option rejects incomplete catalogues. Verify actual archives and byte-identical installs, browser coverage and registry availability before a tagged release.
