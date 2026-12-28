@@ -791,5 +791,41 @@
       "split-handle.webp"
     ],
     "revision": "4cdacb10c1"
+  },
+  {
+    "slug": "envelope-fit",
+    "tag": "kitefold-envelope-fit",
+    "name": "Envelope Fit",
+    "group": "Fields",
+    "description": "Check a card against an envelope interior, including optional 90-degree rotation.",
+    "art": [
+      "fit-envelope.webp",
+      "fit-card.webp"
+    ],
+    "revision": "6c8e1744a4"
+  },
+  {
+    "slug": "edition-date-format",
+    "tag": "kitefold-edition-date-format",
+    "name": "Edition Date Format",
+    "group": "Fields",
+    "description": "Format a chosen calendar date into actual ISO, British, American or Japanese display styles.",
+    "art": [
+      "edition-date-ticket.webp",
+      "edition-date-tab.webp"
+    ],
+    "revision": "4980315e3a"
+  },
+  {
+    "slug": "baseline-grid",
+    "tag": "kitefold-baseline-grid",
+    "name": "Baseline Grid",
+    "group": "Choices",
+    "description": "Toggle an actual typographic grid and select the sample line-height.",
+    "art": [
+      "baseline-sheet.webp",
+      "baseline-square.webp"
+    ],
+    "revision": "d03897892a"
   }
 ]
