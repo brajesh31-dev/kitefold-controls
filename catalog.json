@@ -1081,5 +1081,41 @@
       "duration-hourglass.webp"
     ],
     "revision": "fb2fcf4521"
+  },
+  {
+    "slug": "double-sided-ticket",
+    "tag": "kitefold-double-sided-ticket",
+    "name": "Double-Sided Ticket",
+    "group": "Actions",
+    "description": "Turn a real double-sided local ticket through a reversible 3D flip.",
+    "art": [
+      "ticket-front.webp",
+      "ticket-back.webp"
+    ],
+    "revision": "8deb40371b"
+  },
+  {
+    "slug": "field-drawer",
+    "tag": "kitefold-field-drawer",
+    "name": "Field Drawer",
+    "group": "Disclosure",
+    "description": "An accessible native modal drawer edits local guide and orientation settings, applying or cancelling changes.",
+    "art": [
+      "drawer-box.webp",
+      "drawer-handle.webp"
+    ],
+    "revision": "56870029eb"
+  },
+  {
+    "slug": "tag-combobox",
+    "tag": "kitefold-tag-combobox",
+    "name": "Tag Combobox",
+    "group": "Fields",
+    "description": "Search real local label options and select from the list by keyboard or pointer.",
+    "art": [
+      "combo-tag.webp",
+      "combo-pointer.webp"
+    ],
+    "revision": "334ba32c86"
   }
 ]
