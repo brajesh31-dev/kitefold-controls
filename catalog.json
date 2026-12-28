@@ -1225,5 +1225,41 @@
       "base-arrow.webp"
     ],
     "revision": "9d27250819"
+  },
+  {
+    "slug": "scrub-number",
+    "tag": "kitefold-scrub-number",
+    "name": "Scrub Number",
+    "group": "Ranges",
+    "description": "Drag a real bounded quantity grip or adjust it using native numeric input and keyboard.",
+    "art": [
+      "scrub-rail.webp",
+      "scrub-knob.webp"
+    ],
+    "revision": "0784a2b790"
+  },
+  {
+    "slug": "threshold-gauge",
+    "tag": "kitefold-threshold-gauge",
+    "name": "Threshold Gauge",
+    "group": "Ranges",
+    "description": "Compare a sample load against a user-selected threshold using an actual native meter.",
+    "art": [
+      "threshold-dial.webp",
+      "threshold-needle.webp"
+    ],
+    "revision": "d3e0f18c8c"
+  },
+  {
+    "slug": "print-crop-anchor",
+    "tag": "kitefold-print-crop-anchor",
+    "name": "Print Crop Anchor",
+    "group": "Choices",
+    "description": "Pan an actual covered panoramic print as the selected crop anchor moves.",
+    "art": [
+      "crop-anchor-print.webp",
+      "crop-anchor-frame.webp"
+    ],
+    "revision": "3795156db2"
   }
 ]
