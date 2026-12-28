@@ -1297,5 +1297,42 @@
       "currency-pointer.webp"
     ],
     "revision": "6ac66fce0e"
+  },
+  {
+    "slug": "folding-tabs",
+    "tag": "kitefold-folding-tabs",
+    "name": "Folding Tabs",
+    "group": "Navigation",
+    "description": "Select and reorder actual local content tabs through real drag/drop and keyboard controls.",
+    "art": [
+      "folding-tabs-card.webp",
+      "folding-tabs-grip.webp"
+    ],
+    "revision": "d5702008ea"
+  },
+  {
+    "slug": "field-mask",
+    "tag": "kitefold-field-mask",
+    "name": "Field Mask",
+    "group": "Fields",
+    "description": "Apply and validate the local stock-code format AA-0000, with actual normalized value.",
+    "art": [
+      "field-mask-label.webp",
+      "field-mask-stamp.webp"
+    ],
+    "revision": "1d48e8ef96"
+  },
+  {
+    "slug": "pointer-distance",
+    "tag": "kitefold-pointer-distance",
+    "name": "Pointer Distance",
+    "group": "Ranges",
+    "description": "Move two actual points by pointer, keyboard or ranges and calculate Euclidean distance.",
+    "art": [
+      "distance-grid.webp",
+      "distance-pin.webp",
+      "distance-tape.webp"
+    ],
+    "revision": "45e5bedb3a"
   }
 ]
