@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and fourteen independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and seventeen independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -124,6 +124,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Split Action | Primary button and alternative action choice | Folded cap turns to reveal choices |
 | File Queue | Multiple local file metadata | Paper tickets seat into pocket |
 | Motion Scrub | Progress range and playback | Two map faces rotate at exact fold amount |
+| Paper Counter Undo | Quantity history | Counter stack shifts and arrow turns on undo or redo |
+| Label Address Layout | Example address lines | Postage tab rotates with country choice |
+| Focus Ring Preview | Outline width, color, and actual focus | Paper ring seats on focus |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
