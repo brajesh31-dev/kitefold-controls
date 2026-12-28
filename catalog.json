@@ -8,7 +8,8 @@
     "art": [
       "kite.webp",
       "envelope.webp"
-    ]
+    ],
+    "revision": "20cd5e49c1"
   },
   {
     "slug": "tearline-range",
@@ -19,7 +20,8 @@
     "art": [
       "pennant.webp",
       "tape.webp"
-    ]
+    ],
+    "revision": "c60abcf8ad"
   },
   {
     "slug": "binder-choice",
@@ -30,7 +32,8 @@
     "art": [
       "clip.webp",
       "atlas.webp"
-    ]
+    ],
+    "revision": "6c51de81c1"
   },
   {
     "slug": "ticket-punch",
@@ -41,7 +44,8 @@
     "art": [
       "punch-pass.webp",
       "punch-arm.webp"
-    ]
+    ],
+    "revision": "27bdc186e9"
   },
   {
     "slug": "fold-count",
@@ -52,7 +56,8 @@
     "art": [
       "count-fan.webp",
       "count-tab.webp"
-    ]
+    ],
+    "revision": "90a85bb278"
   },
   {
     "slug": "receipt-copy",
@@ -63,6 +68,7 @@
     "art": [
       "receipt.webp",
       "receipt-flap.webp"
-    ]
+    ],
+    "revision": "d656f97b13"
   }
 ]
