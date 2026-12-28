@@ -1334,5 +1334,41 @@
       "distance-tape.webp"
     ],
     "revision": "45e5bedb3a"
+  },
+  {
+    "slug": "split-action",
+    "tag": "kitefold-split-action",
+    "name": "Split Action",
+    "group": "Actions",
+    "description": "Choose a local default action separately from applying it to the sample.",
+    "art": [
+      "split-action-plaque.webp",
+      "split-action-chevron.webp"
+    ],
+    "revision": "4b7d02e8f7"
+  },
+  {
+    "slug": "file-queue",
+    "tag": "kitefold-file-queue",
+    "name": "File Queue",
+    "group": "Files",
+    "description": "Select up to three bounded local file records, independently remove them or clear queue without any upload.",
+    "art": [
+      "file-queue-pocket.webp",
+      "file-queue-ticket.webp"
+    ],
+    "revision": "032500d17c"
+  },
+  {
+    "slug": "motion-scrub",
+    "tag": "kitefold-motion-scrub",
+    "name": "Motion Scrub",
+    "group": "Ranges",
+    "description": "Scrub a real paper-map fold at every progress value or play its reversible animation.",
+    "art": [
+      "motion-map.webp",
+      "motion-hinge.webp"
+    ],
+    "revision": "76a7061233"
   }
 ]
