@@ -395,5 +395,41 @@
       "convert-weight.webp"
     ],
     "revision": "e92f317060"
+  },
+  {
+    "slug": "dispatch-span",
+    "tag": "kitefold-dispatch-span",
+    "name": "Dispatch Span",
+    "group": "Fields",
+    "description": "Choose two ordered dates, calculate actual inclusive days and move the linked paper flags.",
+    "art": [
+      "range-calendar.webp",
+      "range-flags.webp"
+    ],
+    "revision": "7d9609642f"
+  },
+  {
+    "slug": "edition-export",
+    "tag": "kitefold-edition-export",
+    "name": "Edition Export",
+    "group": "Actions",
+    "description": "Choose an edition and format; generate a real JSON or CSV local download.",
+    "art": [
+      "export-envelope.webp",
+      "export-sheet.webp"
+    ],
+    "revision": "da55fb27cb"
+  },
+  {
+    "slug": "branch-index",
+    "tag": "kitefold-branch-index",
+    "name": "Branch Index",
+    "group": "Navigation",
+    "description": "Expand native branches, select a real leaf and collapse the paper hierarchy.",
+    "art": [
+      "tree-spine.webp",
+      "tree-hinge.webp"
+    ],
+    "revision": "3be377d83d"
   }
 ]
