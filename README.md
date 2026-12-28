@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and twenty-three independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and twenty-six independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -133,6 +133,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Modulo Wheel | Whole number and divisor | Pointer turns to the normalized remainder |
 | Set Overlap | Two comma-separated lists | Clip seats when both lists intersect |
 | Paragraph Indent | Indent range 0–40px | Seal slides with the selected indentation |
+| Border Proof | Thickness and style | Measuring grip slides as the border thickens |
+| Text Direction | LTR, RTL or auto direction | Paper arrow slides with the resolved direction |
+| Map Distance | Millimetres and map ratio | Route indicator advances along the illustrated map |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
