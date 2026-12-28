@@ -1,0 +1,1 @@
+Kitefold: original single-file form-associated custom elements, native controls and embedded WebP paper art, no runtime imports. Current catalogue is catalog.json; docs and status in README.md. No registry publication yet.
