@@ -755,5 +755,41 @@
       "fraction-arrow.webp"
     ],
     "revision": "4dcebd77dd"
+  },
+  {
+    "slug": "press-keypad",
+    "tag": "kitefold-press-keypad",
+    "name": "Press Keypad",
+    "group": "Fields",
+    "description": "A real numeric keypad and keyboard input preserve six digits and leading zeroes.",
+    "art": [
+      "keypad-plaque.webp",
+      "keypad-key.webp"
+    ],
+    "revision": "537b6d7c14"
+  },
+  {
+    "slug": "margin-presets",
+    "tag": "kitefold-margin-presets",
+    "name": "Margin Presets",
+    "group": "Choices",
+    "description": "Change all four actual proof padding edges with native margin presets.",
+    "art": [
+      "margin-card.webp",
+      "margin-gauge.webp"
+    ],
+    "revision": "a1385fcf7f"
+  },
+  {
+    "slug": "folio-split",
+    "tag": "kitefold-folio-split",
+    "name": "Folio Split",
+    "group": "Fields",
+    "description": "Split a local phrase into actual trimmed pieces using comma, pipe or space.",
+    "art": [
+      "split-strip.webp",
+      "split-handle.webp"
+    ],
+    "revision": "4cdacb10c1"
   }
 ]
