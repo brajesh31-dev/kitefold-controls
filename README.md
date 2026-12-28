@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains eighty-four independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains eighty-seven independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -94,6 +94,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Photo Turn | 90-degree rotation | Whole photo rotates with reversible angular travel |
 | Scroll Folio | Real scroll and linked range | Tassel bookmark follows the text |
 | Quarter Calendar | Year and quarter radio choice | Folded corner marker follows quarter |
+| Postcard Carousel | Current postcard | Printed cards move in a reversible track |
+| Font Specimen | Font family and sample | Letterpress block seats on selected family |
+| Wrap Proof | Wrap toggle and text | Paper seam latch reverses as lines wrap |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
