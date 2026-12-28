@@ -575,5 +575,41 @@
       "grid-crossbar.webp"
     ],
     "revision": "d81857678a"
+  },
+  {
+    "slug": "inline-label",
+    "tag": "kitefold-inline-label",
+    "name": "Inline Label",
+    "group": "Fields",
+    "description": "Edit a label explicitly, cancel with Escape or save the actual text.",
+    "art": [
+      "edit-frame.webp",
+      "edit-pencil.webp"
+    ],
+    "revision": "f4cb06bb85"
+  },
+  {
+    "slug": "proof-delta",
+    "tag": "kitefold-proof-delta",
+    "name": "Proof Delta",
+    "group": "Fields",
+    "description": "Compare two actual strings and mark inserted or removed Unicode code points.",
+    "art": [
+      "delta-slips.webp",
+      "delta-hinge.webp"
+    ],
+    "revision": "aea4f91393"
+  },
+  {
+    "slug": "pocket-transfer",
+    "tag": "kitefold-pocket-transfer",
+    "name": "Pocket Transfer",
+    "group": "Choices",
+    "description": "Move real selected records between two native multi-select lists without duplication.",
+    "art": [
+      "transfer-pockets.webp",
+      "transfer-shuttle.webp"
+    ],
+    "revision": "536fd9b8e1"
   }
 ]
