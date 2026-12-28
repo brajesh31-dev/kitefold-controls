@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains thirty-three independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains thirty-six independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -43,6 +43,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Dispatch Review | Native dialog approval | Seal seats on confirmed draft |
 | Proof Timer | Real pausable countdown | Paper grains move through hourglass |
 | Weight Convert | Grams and ounces | Weight moves between pans |
+| Dispatch Span | Inclusive ordered dates | Connected flags stretch |
+| Edition Export | Actual local JSON/CSV | Document emerges from envelope |
+| Branch Index | Native expandable hierarchy | Hinged paper branches open |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
