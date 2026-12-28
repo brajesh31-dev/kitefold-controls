@@ -683,5 +683,41 @@
       "subtotal-tab.webp"
     ],
     "revision": "981c26a02c"
+  },
+  {
+    "slug": "postal-format",
+    "tag": "kitefold-postal-format",
+    "name": "Postal Format",
+    "group": "Fields",
+    "description": "Country-specific local postal syntax validation, with a reversible seal.",
+    "art": [
+      "postal-label.webp",
+      "postal-seal.webp"
+    ],
+    "revision": "3bf42f2a09"
+  },
+  {
+    "slug": "command-book",
+    "tag": "kitefold-command-book",
+    "name": "Command Book",
+    "group": "Actions",
+    "description": "Search and execute three actual local sample commands with keyboard or pointer.",
+    "art": [
+      "command-booklet.webp",
+      "command-pointer.webp"
+    ],
+    "revision": "0506e13685"
+  },
+  {
+    "slug": "typeset-align",
+    "tag": "kitefold-typeset-align",
+    "name": "Typeset Align",
+    "group": "Choices",
+    "description": "Native choice changes actual text alignment while the folded tab travels.",
+    "art": [
+      "typeset-proof.webp",
+      "typeset-tab.webp"
+    ],
+    "revision": "bee72465e2"
   }
 ]
