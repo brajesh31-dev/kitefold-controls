@@ -935,5 +935,41 @@
       "density-knob.webp"
     ],
     "revision": "2586d1dd1a"
+  },
+  {
+    "slug": "bookmark-pocket",
+    "tag": "kitefold-bookmark-pocket",
+    "name": "Bookmark Pocket",
+    "group": "Choices",
+    "description": "Save or remove local sample records into a real independent bookmark list.",
+    "art": [
+      "bookmark-pocket.webp",
+      "bookmark-tab.webp"
+    ],
+    "revision": "d691c7622c"
+  },
+  {
+    "slug": "angle-units",
+    "tag": "kitefold-angle-units",
+    "name": "Angle Units",
+    "group": "Ranges",
+    "description": "Convert an actual angle to degrees, radians and turns with a reversible needle.",
+    "art": [
+      "angle-dial.webp",
+      "angle-needle.webp"
+    ],
+    "revision": "056ac7fbb5"
+  },
+  {
+    "slug": "edition-code",
+    "tag": "kitefold-edition-code",
+    "name": "Edition Code",
+    "group": "Fields",
+    "description": "Enter a five-digit local edition identifier using segmented native inputs, keyboard and paste.",
+    "art": [
+      "edition-code-strip.webp",
+      "edition-code-disc.webp"
+    ],
+    "revision": "beb281a2bb"
   }
 ]
