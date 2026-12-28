@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and forty-four independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and forty-seven independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -154,6 +154,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Text Normalize | Text and normalization mode | Paper fold seats when text changes |
 | Field Swap | Origin and destination | Illustrated arrow rotates on each swap |
 | Radius Preview | Radius range 0–44px | Frame grip moves with the radius |
+| Numeric Step Validation | Quantity and allowed step | Stamp seats on a valid step |
+| Column Visibility | Visible table columns | Ledger flap rises when columns are hidden |
+| Sticky List Header | Sticky heading and scroll position | Paper tab follows scroll progress |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
