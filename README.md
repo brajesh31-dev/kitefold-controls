@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains eighteen independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains twenty-one independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -28,6 +28,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Corner Note | Dismiss/restore notification | Memo corner peels away |
 | Privacy Shutter | Masked input reveal | Paper flap lifts |
 | Color Proof | Color and contrast | Ink proof swatch changes |
+| Proof Compare | Image wipe range | Reveals inked proof against pale |
+| Ledger Sort | Stable ordered records | Paper records move as actual order changes |
+| Postal Tag Input | Unique removable labels | Tags clip onto the rail |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
