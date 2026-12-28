@@ -1514,5 +1514,41 @@
       "map-distance-marker.webp"
     ],
     "revision": "964aac66f9"
+  },
+  {
+    "slug": "local-draft-lock",
+    "tag": "kitefold-local-draft-lock",
+    "name": "Local Draft Lock",
+    "group": "Switches",
+    "description": "Toggle real local read-only editing while preserving an ordinary sample draft.",
+    "art": [
+      "draft-lock-envelope.webp",
+      "draft-lock-latch.webp"
+    ],
+    "revision": "ac46402dd8"
+  },
+  {
+    "slug": "alpha-ink",
+    "tag": "kitefold-alpha-ink",
+    "name": "Alpha Ink",
+    "group": "Ranges",
+    "description": "Change actual ink opacity over a selected paper background and calculate the composite color.",
+    "art": [
+      "alpha-ink-port.webp",
+      "alpha-ink-drop.webp"
+    ],
+    "revision": "b8ad5b4c8a"
+  },
+  {
+    "slug": "quote-nest",
+    "tag": "kitefold-quote-nest",
+    "name": "Quote Nest",
+    "group": "Ranges",
+    "description": "Select a nesting depth and create actual nested semantic blockquote elements.",
+    "art": [
+      "quote-nest-book.webp",
+      "quote-nest-flag.webp"
+    ],
+    "revision": "0c06e8e459"
   }
 ]
