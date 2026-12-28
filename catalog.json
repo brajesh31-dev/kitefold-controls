@@ -1478,5 +1478,41 @@
       "paragraph-indent-seal.webp"
     ],
     "revision": "18d45cfc36"
+  },
+  {
+    "slug": "border-proof",
+    "tag": "kitefold-border-proof",
+    "name": "Border Proof",
+    "group": "Ranges",
+    "description": "Change actual border style and thickness on a framed live sample.",
+    "art": [
+      "border-proof-frame.webp",
+      "border-proof-bar.webp"
+    ],
+    "revision": "652d36aa73"
+  },
+  {
+    "slug": "text-direction",
+    "tag": "kitefold-text-direction",
+    "name": "Text Direction",
+    "group": "Fields",
+    "description": "Set explicit or automatic bidirectional layout on editable sample text.",
+    "art": [
+      "text-direction-letter.webp",
+      "text-direction-arrow.webp"
+    ],
+    "revision": "c3a1bf4574"
+  },
+  {
+    "slug": "map-distance",
+    "tag": "kitefold-map-distance",
+    "name": "Map Distance",
+    "group": "Ranges",
+    "description": "Convert a measured model map distance and representative scale into metres or kilometres.",
+    "art": [
+      "map-distance-atlas.webp",
+      "map-distance-marker.webp"
+    ],
+    "revision": "964aac66f9"
   }
 ]
