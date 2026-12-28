@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains ninety independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains ninety-three independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -100,6 +100,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Print Exposure | Two native exposure ranges | Sun aperture turns as exposure changes |
 | Paper Accordion | Exclusive disclosure sections | Hinge rotates with actual open state |
 | Duration Convert | Hours, minutes, seconds | Paper hourglass turns with duration |
+| Double-Sided Ticket | Front/back button state | Two original faces rotate as one card |
+| Field Drawer | Draft settings dialog | Drawer handle pulls and modal slides |
+| Tag Combobox | Filtered combobox options | Pointer marks the active suggestion |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
