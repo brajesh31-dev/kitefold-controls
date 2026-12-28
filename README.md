@@ -1,2 +1,40 @@
-# kitefold-controls
-Original tactile paper-workshop UI controls: folded paper, perforated tape, native interaction and one-file zero-dependency modules.
+# Kitefold Controls
+An original print-workshop interface collection. Folded paper, perforated tape and angular clips are the operating mechanisms, not decorative illustrations.
+
+[Interactive gallery](https://brajesh31-dev.github.io/kitefold-controls/) · [Design and motion](docs/design.md) · [Accessibility](docs/accessibility.md)
+
+![Original geometric paper atlas](assets/atlas.webp)
+
+## Current catalogue
+Target: 162 distinct controls. The gallery reports actual implemented counts. The initial source milestone contains three independently usable controls.
+
+| Control | Native state | Motion |
+|---|---|---|
+| Kite Latch | Boolean switch | Folded tab travels between detents |
+| Tearline Range | 0–100 range | Perforated tape reveals and pennant follows |
+| Binder Choice | Radio group | Clip and selected card move together |
+
+## Use
+Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
+
+```html
+<script type="module" src="./controls/latch.mjs"></script>
+<kitefold-latch name="ready"></kitefold-latch>
+```
+Source modules are available directly while the library is under development. Individual and umbrella npm command names are documented when verified registry packages exist; no npm publication is currently claimed.
+
+Run `node --test tests/*.test.mjs`; serve locally with `python3 -m http.server 8000`.
+
+## Architecture
+```mermaid
+flowchart LR
+  A[Native input] --> B[Form-associated custom element]
+  B --> C[Visual material state]
+  B --> D[Input/change event]
+  B --> E[Form value]
+  F[Original embedded WebP] --> C
+```
+Each control uses an independent browser ES module in controls/. Assets/ retains original optimized source art. Gallery and catalogue are separate from standalone controls.
+
+## Release
+GitHub Pages via Actions. No registry publication until all 162 source controls, browser checks, package integrity and actual registry verification pass. MIT original source code.
