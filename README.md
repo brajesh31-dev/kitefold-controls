@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains ninety-six independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains ninety-nine independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -106,6 +106,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Photo Fit | Image object-fit choice | Actual image crops, fits or stretches |
 | Word Ledger | Text and language choice | Ledger tab tracks actual word count |
 | Print Scale Gauge | Original dimensions and scale | Copper clamp follows scale |
+| ISO Week Ticket | Calendar date | Folded day marker moves across the week |
+| Fold Layout | Sheet width and fold choice | Actual panels fold in reverse or open |
+| Line Number Proof | Multiline text and number toggle | Paper margin tab reveals line numbers |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
