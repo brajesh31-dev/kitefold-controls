@@ -1838,5 +1838,41 @@
       "text-line-sort-arrow.webp"
     ],
     "revision": "5a9f7945b9"
+  },
+  {
+    "slug": "query-label",
+    "tag": "kitefold-query-label",
+    "name": "Query Label",
+    "group": "Fields",
+    "description": "Build an actual encoded URLSearchParams query from local text and view options without navigation.",
+    "art": [
+      "query-label-tag.webp",
+      "query-label-tie.webp"
+    ],
+    "revision": "3983e9cfb9"
+  },
+  {
+    "slug": "unit-price",
+    "tag": "kitefold-unit-price",
+    "name": "Unit Price",
+    "group": "Steppers",
+    "description": "Calculate an illustrative unit price from actual bounded integer cents and quantity.",
+    "art": [
+      "unit-price-receipt.webp",
+      "unit-price-needle.webp"
+    ],
+    "revision": "5113fc3a56"
+  },
+  {
+    "slug": "text-highlight",
+    "tag": "kitefold-text-highlight",
+    "name": "Text Highlight",
+    "group": "Fields",
+    "description": "Highlight literal case-sensitive matches in editable text using real semantic mark elements.",
+    "art": [
+      "text-highlight-book.webp",
+      "text-highlight-marker.webp"
+    ],
+    "revision": "84f077cc30"
   }
 ]
