@@ -1,18 +1,21 @@
 # Kitefold Controls
 An original print-workshop interface collection. Folded paper, perforated tape and angular clips are the operating mechanisms, not decorative illustrations.
 
-[Interactive gallery](https://brajesh31-dev.github.io/kitefold-controls/) · [Design and motion](docs/design.md) · [Accessibility](docs/accessibility.md)
+[Local form demonstration](https://brajesh31-dev.github.io/kitefold-controls/form.html) · [Interactive gallery](https://brajesh31-dev.github.io/kitefold-controls/) · [Design and motion](docs/design.md) · [Accessibility](docs/accessibility.md)
 
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The initial source milestone contains three independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains six independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
 | Kite Latch | Boolean switch | Folded tab travels between detents |
 | Tearline Range | 0–100 range | Perforated tape reveals and pennant follows |
 | Binder Choice | Radio group | Clip and selected card move together |
+| Ticket Punch | Checkbox | Pass moves into paper punch |
+| Fold Count | Bounded 0–5 stepper | Receipt fan opens and closes |
+| Receipt Copy | Clipboard action | Duplicate unfolds only after success |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
