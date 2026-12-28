@@ -323,5 +323,41 @@
       "allocation-shuttle.webp"
     ],
     "revision": "47fc28dd50"
+  },
+  {
+    "slug": "clock-ticket",
+    "tag": "kitefold-clock-ticket",
+    "name": "Clock Ticket",
+    "group": "Fields",
+    "description": "Select a local time using native time entry; the illustrated clock follows actual hours and minutes.",
+    "art": [
+      "clock-face.webp",
+      "clock-hands.webp"
+    ],
+    "revision": "24f225f0b6"
+  },
+  {
+    "slug": "shortcut-design",
+    "tag": "kitefold-shortcut-design",
+    "name": "Shortcut Design",
+    "group": "Fields",
+    "description": "Choose modifiers and a key to design a local chord; no keystroke capture or shortcut registration.",
+    "art": [
+      "shortcut-keys.webp",
+      "shortcut-bolt.webp"
+    ],
+    "revision": "08b22a731d"
+  },
+  {
+    "slug": "text-measure",
+    "tag": "kitefold-text-measure",
+    "name": "Text Measure",
+    "group": "Fields",
+    "description": "A rolling paper spool measures the actual grapheme count against a 60-character caption limit.",
+    "art": [
+      "text-slip.webp",
+      "text-spool.webp"
+    ],
+    "revision": "1603daa416"
   }
 ]
