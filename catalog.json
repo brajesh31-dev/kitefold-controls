@@ -827,5 +827,41 @@
       "baseline-square.webp"
     ],
     "revision": "d03897892a"
+  },
+  {
+    "slug": "image-mount",
+    "tag": "kitefold-image-mount",
+    "name": "Image Mount",
+    "group": "Files",
+    "description": "Preview a bounded local PNG, JPEG or WebP without uploading it; remove the preview.",
+    "art": [
+      "image-mount.webp",
+      "image-tab.webp"
+    ],
+    "revision": "9a2f94d68a"
+  },
+  {
+    "slug": "text-replace",
+    "tag": "kitefold-text-replace",
+    "name": "Text Replace",
+    "group": "Fields",
+    "description": "Replace all literal case-sensitive matches in a sample caption and undo the change.",
+    "art": [
+      "replace-ledger.webp",
+      "replace-arrow.webp"
+    ],
+    "revision": "56d53eeec1"
+  },
+  {
+    "slug": "paper-weight",
+    "tag": "kitefold-paper-weight",
+    "name": "Paper Weight",
+    "group": "Fields",
+    "description": "Estimate actual paper mass from size, grams per square meter and sheet count.",
+    "art": [
+      "weight-paper.webp",
+      "weight-stamp.webp"
+    ],
+    "revision": "dec32f1dbb"
   }
 ]
