@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and forty-seven independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and fifty independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -157,6 +157,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Numeric Step Validation | Quantity and allowed step | Stamp seats on a valid step |
 | Column Visibility | Visible table columns | Ledger flap rises when columns are hidden |
 | Sticky List Header | Sticky heading and scroll position | Paper tab follows scroll progress |
+| Stats Ledger | Comma-separated numeric values | Counting clip seats for valid numbers |
+| Table Selection Total | Selected rows and exact total | Ticket moves with selected route count |
+| Grayscale Proof | Grayscale 0–100% | Slide lens follows grayscale amount |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
