@@ -1370,5 +1370,41 @@
       "motion-hinge.webp"
     ],
     "revision": "76a7061233"
+  },
+  {
+    "slug": "paper-counter-undo",
+    "tag": "kitefold-paper-counter-undo",
+    "name": "Paper Counter Undo",
+    "group": "Steppers",
+    "description": "A bounded counter with real undo/redo history and redo invalidation after editing.",
+    "art": [
+      "counter-undo-stack.webp",
+      "counter-undo-arrow.webp"
+    ],
+    "revision": "57a899305c"
+  },
+  {
+    "slug": "label-address-layout",
+    "tag": "kitefold-label-address-layout",
+    "name": "Label Address Layout",
+    "group": "Fields",
+    "description": "Format an editable local mock recipient, locality and country into actual displayed label lines.",
+    "art": [
+      "address-layout-label.webp",
+      "address-layout-tab.webp"
+    ],
+    "revision": "1d3190fa8b"
+  },
+  {
+    "slug": "focus-ring-preview",
+    "tag": "kitefold-focus-ring-preview",
+    "name": "Focus Ring Preview",
+    "group": "Ranges",
+    "description": "Test actual keyboard focus with adjustable accessible outline width and color on a native button.",
+    "art": [
+      "focus-sample-button.webp",
+      "focus-sample-ring.webp"
+    ],
+    "revision": "ba6f5abaf3"
   }
 ]
