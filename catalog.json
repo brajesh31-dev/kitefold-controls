@@ -70,5 +70,41 @@
       "receipt-flap.webp"
     ],
     "revision": "d656f97b13"
+  },
+  {
+    "slug": "ribbon-tabs",
+    "tag": "kitefold-ribbon-tabs",
+    "name": "Ribbon Tabs",
+    "group": "Navigation",
+    "description": "A paper ribbon travels between process tabs; the selected panel lifts from its folder.",
+    "art": [
+      "tabs-folder.webp",
+      "tabs-pointer.webp"
+    ],
+    "revision": "5ea571a33d"
+  },
+  {
+    "slug": "folded-disclosure",
+    "tag": "kitefold-folded-disclosure",
+    "name": "Folded Disclosure",
+    "group": "Disclosure",
+    "description": "A bound gatefold opens and closes around genuine native details content.",
+    "art": [
+      "disclosure-closed.webp",
+      "disclosure-open.webp"
+    ],
+    "revision": "56141f0293"
+  },
+  {
+    "slug": "address-guide",
+    "tag": "kitefold-address-guide",
+    "name": "Address Guide",
+    "group": "Fields",
+    "description": "A paper validation seal reacts to browser email syntax, with no sending or address verification.",
+    "art": [
+      "address-envelope.webp",
+      "address-seal.webp"
+    ],
+    "revision": "64d2ea959f"
   }
 ]
