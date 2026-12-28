@@ -503,5 +503,41 @@
       "queue-tab.webp"
     ],
     "revision": "5620084b60"
+  },
+  {
+    "slug": "draft-archive",
+    "tag": "kitefold-draft-archive",
+    "name": "Draft Archive",
+    "group": "Actions",
+    "description": "Explicitly save, restore and clear a non-sensitive sample title in this browser.",
+    "art": [
+      "archive-drawer.webp",
+      "archive-ticket.webp"
+    ],
+    "revision": "333c1da910"
+  },
+  {
+    "slug": "ink-blend",
+    "tag": "kitefold-ink-blend",
+    "name": "Ink Blend",
+    "group": "Ranges",
+    "description": "Mix two selected sRGB colors and observe an actual interpolated hex value.",
+    "art": [
+      "mix-boards.webp",
+      "mix-squeegee.webp"
+    ],
+    "revision": "899b91fc7c"
+  },
+  {
+    "slug": "number-ledger",
+    "tag": "kitefold-number-ledger",
+    "name": "Number Ledger",
+    "group": "Fields",
+    "description": "Format a real numeric value across locale and notation choices with Intl.NumberFormat.",
+    "art": [
+      "number-ledger.webp",
+      "number-stamp.webp"
+    ],
+    "revision": "ceb6e244c1"
   }
 ]
