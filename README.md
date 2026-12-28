@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and fifty independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and fifty-three independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -160,6 +160,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Stats Ledger | Comma-separated numeric values | Counting clip seats for valid numbers |
 | Table Selection Total | Selected rows and exact total | Ticket moves with selected route count |
 | Grayscale Proof | Grayscale 0–100% | Slide lens follows grayscale amount |
+| Date Offset | Date and signed calendar-day offset | Folded arrow reverses with signed offset |
+| Temperature Convert | Numeric temperature and unit | Paper gauge moves with Celsius-equivalent temperature |
+| Text Line Sort | Editable lines and sort direction | Folded arrow turns with ordering |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
