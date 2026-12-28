@@ -52,7 +52,7 @@
     "tag": "kitefold-fold-count",
     "name": "Fold Count",
     "group": "Steppers",
-    "description": "A bounded 0\u20135 receipt fan expands and collapses as copies are added or removed.",
+    "description": "A bounded 0–5 receipt fan expands and collapses as copies are added or removed.",
     "art": [
       "count-fan.webp",
       "count-tab.webp"
@@ -437,7 +437,7 @@
     "tag": "kitefold-rail-split",
     "name": "Rail Split",
     "group": "Ranges",
-    "description": "Resize actual adjacent map and notes panels within a 25\u201375% split.",
+    "description": "Resize actual adjacent map and notes panels within a 25–75% split.",
     "art": [
       "split-panel.webp",
       "split-rivet.webp"
@@ -485,7 +485,7 @@
     "tag": "kitefold-reading-loupe",
     "name": "Reading Loupe",
     "group": "Ranges",
-    "description": "Magnify real sample text from 100\u2013250% inside a paper lens.",
+    "description": "Magnify real sample text from 100–250% inside a paper lens.",
     "art": [
       "loupe-case.webp",
       "loupe-ring.webp"
@@ -617,7 +617,7 @@
     "tag": "kitefold-direction-dial",
     "name": "Direction Dial",
     "group": "Ranges",
-    "description": "Rotate an actual paper compass needle through 0\u2013360 degrees with a native range.",
+    "description": "Rotate an actual paper compass needle through 0–360 degrees with a native range.",
     "art": [
       "direction-rose.webp",
       "direction-needle.webp"
@@ -1406,5 +1406,41 @@
       "focus-sample-ring.webp"
     ],
     "revision": "ba6f5abaf3"
+  },
+  {
+    "slug": "jump-index",
+    "tag": "kitefold-jump-index",
+    "name": "Jump Index",
+    "group": "Navigation",
+    "description": "Navigate and scroll among real local sections with a reversible index flag.",
+    "art": [
+      "jump-index-board.webp",
+      "jump-index-flag.webp"
+    ],
+    "revision": "9e55c7e401"
+  },
+  {
+    "slug": "split-preview",
+    "tag": "kitefold-split-preview",
+    "name": "Split Preview",
+    "group": "Layout",
+    "description": "Select an actual two-column or stacked arrangement for a print and caption.",
+    "art": [
+      "split-preview-folio.webp",
+      "split-preview-clip.webp"
+    ],
+    "revision": "6b0e5e7ca3"
+  },
+  {
+    "slug": "slug-preview",
+    "tag": "kitefold-slug-preview",
+    "name": "Slug Preview",
+    "group": "Fields",
+    "description": "Generate a local bounded ASCII URL slug from an editable page title.",
+    "art": [
+      "slug-preview-tag.webp",
+      "slug-preview-stamp.webp"
+    ],
+    "revision": "af4727a59a"
   }
 ]
