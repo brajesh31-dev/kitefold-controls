@@ -214,5 +214,41 @@
       "color-loupe.webp"
     ],
     "revision": "fed201298c"
+  },
+  {
+    "slug": "proof-compare",
+    "tag": "kitefold-proof-compare",
+    "name": "Proof Compare",
+    "group": "Ranges",
+    "description": "A real image wipe reveals an inked lighthouse print over its pale proof.",
+    "art": [
+      "proof-pale.webp",
+      "proof-ink.webp"
+    ],
+    "revision": "03ae32a6a7"
+  },
+  {
+    "slug": "ledger-sort",
+    "tag": "kitefold-ledger-sort",
+    "name": "Ledger Sort",
+    "group": "Navigation",
+    "description": "Sort actual edition records by name, date or quantity; the paper rows move to their new order.",
+    "art": [
+      "ledger-stack.webp",
+      "ledger-tab.webp"
+    ],
+    "revision": "71d7bed2cc"
+  },
+  {
+    "slug": "postal-tag-input",
+    "tag": "kitefold-postal-tag-input",
+    "name": "Postal Tag Input",
+    "group": "Fields",
+    "description": "Clip up to five unique dispatch labels onto the rail; add and remove real tags.",
+    "art": [
+      "postal-tag.webp",
+      "postal-ring.webp"
+    ],
+    "revision": "1d132bd128"
   }
 ]
