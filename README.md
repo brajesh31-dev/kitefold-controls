@@ -6,7 +6,7 @@ An original print-workshop interface collection. Folded paper, perforated tape a
 ![Original geometric paper atlas](assets/atlas.webp)
 
 ## Current catalogue
-Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and thirty-five independently usable controls.
+Target: 162 distinct controls. The gallery reports actual implemented counts. The current source catalogue contains one hundred and thirty-eight independently usable controls.
 
 | Control | Native state | Motion |
 |---|---|---|
@@ -145,6 +145,9 @@ Target: 162 distinct controls. The gallery reports actual implemented counts. Th
 | Round Increment | Value, rounding increment and direction | Seal seats on a valid rounded result |
 | List Semantics | Bullets, numbers or alphabetic letters | Journal marker slides as list structure changes |
 | Padding Axis | Independent inline and block padding | Paper slider follows the horizontal padding |
+| Required Field Gate | Mode and required reference value | Marker seats when reference is required |
+| Exclusive Check | Independent choices or None | Original checkmarks seat with selected notes |
+| Middle Ellipsis | Editable text and visible length | Slide grip tracks display limit |
 
 ## Use
 Each standalone browser module includes its own original WebP data, styles and native controls. No runtime dependencies.
