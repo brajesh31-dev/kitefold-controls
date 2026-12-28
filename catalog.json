@@ -178,5 +178,41 @@
       "date-pointer.webp"
     ],
     "revision": "f2996c0722"
+  },
+  {
+    "slug": "corner-note",
+    "tag": "kitefold-corner-note",
+    "name": "Corner Note",
+    "group": "Feedback",
+    "description": "A workshop memo peels off the board on dismiss and can be restored.",
+    "art": [
+      "corner-note.webp",
+      "corner-peel.webp"
+    ],
+    "revision": "8723ba4b7b"
+  },
+  {
+    "slug": "privacy-shutter",
+    "tag": "kitefold-privacy-shutter",
+    "name": "Privacy Shutter",
+    "group": "Fields",
+    "description": "A paper shutter lifts as a real password input switches between masked and visible.",
+    "art": [
+      "privacy-sleeve.webp",
+      "privacy-flap.webp"
+    ],
+    "revision": "23815b145c"
+  },
+  {
+    "slug": "color-proof",
+    "tag": "kitefold-color-proof",
+    "name": "Color Proof",
+    "group": "Fields",
+    "description": "A native ink color picker updates the swatch and computes contrast against white or black.",
+    "art": [
+      "color-card.webp",
+      "color-loupe.webp"
+    ],
+    "revision": "fed201298c"
   }
 ]
