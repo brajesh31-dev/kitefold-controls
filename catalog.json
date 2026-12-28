@@ -1874,5 +1874,41 @@
       "text-highlight-marker.webp"
     ],
     "revision": "84f077cc30"
+  },
+  {
+    "slug": "file-size-units",
+    "tag": "kitefold-file-size-units",
+    "name": "File Size Units",
+    "group": "Steppers",
+    "description": "Convert an actual byte count to decimal and binary file-size units.",
+    "art": [
+      "file-size-label.webp",
+      "file-size-clasp.webp"
+    ],
+    "revision": "4a9d4b92af"
+  },
+  {
+    "slug": "text-join",
+    "tag": "kitefold-text-join",
+    "name": "Text Join",
+    "group": "Fields",
+    "description": "Join actual editable lines with a selected delimiter and optional blank-line removal.",
+    "art": [
+      "text-join-book.webp",
+      "text-join-ring.webp"
+    ],
+    "revision": "dfbbc5db95"
+  },
+  {
+    "slug": "value-clamp",
+    "tag": "kitefold-value-clamp",
+    "name": "Value Clamp",
+    "group": "Steppers",
+    "description": "Clamp an actual numeric input to independently editable valid minimum and maximum bounds.",
+    "art": [
+      "value-clamp-rail.webp",
+      "value-clamp-grip.webp"
+    ],
+    "revision": "5fccdf2d48"
   }
 ]
