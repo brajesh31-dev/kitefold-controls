@@ -863,5 +863,41 @@
       "weight-stamp.webp"
     ],
     "revision": "dec32f1dbb"
+  },
+  {
+    "slug": "print-bleed",
+    "tag": "kitefold-print-bleed",
+    "name": "Print Bleed",
+    "group": "Ranges",
+    "description": "Calculate actual trim plus bleed dimensions and visualize the outer boundary.",
+    "art": [
+      "bleed-proof.webp",
+      "bleed-spacer.webp"
+    ],
+    "revision": "cf8bab2b98"
+  },
+  {
+    "slug": "paper-character-map",
+    "tag": "kitefold-paper-character-map",
+    "name": "Paper Character Map",
+    "group": "Fields",
+    "description": "Insert six characters at the actual caret or selected text in a local editable caption.",
+    "art": [
+      "character-tray.webp",
+      "character-key.webp"
+    ],
+    "revision": "79ab3fe93d"
+  },
+  {
+    "slug": "page-sequence",
+    "tag": "kitefold-page-sequence",
+    "name": "Page Sequence",
+    "group": "Fields",
+    "description": "Parse page selections, ranges and duplicates into actual unique ordered page numbers.",
+    "art": [
+      "sequence-tickets.webp",
+      "sequence-arrow.webp"
+    ],
+    "revision": "2a50a16486"
   }
 ]
