@@ -1,5 +1,68 @@
 [
- {"slug":"latch","tag":"kitefold-latch","name":"Kite Latch","group":"Switches","description":"The folded paper tab travels across two detents; the native switch owns dispatch-ready state.","art":["kite.webp","envelope.webp"]},
- {"slug":"tearline-range","tag":"kitefold-tearline-range","name":"Tearline Range","group":"Ranges","description":"A pennant grip advances and retreats as perforated tape is exposed under the rail.","art":["pennant.webp","tape.webp"]},
- {"slug":"binder-choice","tag":"kitefold-binder-choice","name":"Binder Choice","group":"Choices","description":"A moving folded clip selects one of three paper finishes and releases the previous card.","art":["clip.webp","atlas.webp"]}
+  {
+    "slug": "latch",
+    "tag": "kitefold-latch",
+    "name": "Kite Latch",
+    "group": "Switches",
+    "description": "The folded paper tab travels across two detents; the native switch owns dispatch-ready state.",
+    "art": [
+      "kite.webp",
+      "envelope.webp"
+    ]
+  },
+  {
+    "slug": "tearline-range",
+    "tag": "kitefold-tearline-range",
+    "name": "Tearline Range",
+    "group": "Ranges",
+    "description": "A pennant grip advances and retreats as perforated tape is exposed under the rail.",
+    "art": [
+      "pennant.webp",
+      "tape.webp"
+    ]
+  },
+  {
+    "slug": "binder-choice",
+    "tag": "kitefold-binder-choice",
+    "name": "Binder Choice",
+    "group": "Choices",
+    "description": "A moving folded clip selects one of three paper finishes and releases the previous card.",
+    "art": [
+      "clip.webp",
+      "atlas.webp"
+    ]
+  },
+  {
+    "slug": "ticket-punch",
+    "tag": "kitefold-ticket-punch",
+    "name": "Ticket Punch",
+    "group": "Choices",
+    "description": "The inspection pass slides into the punch; a visible hole records approval and restores on reversal.",
+    "art": [
+      "punch-pass.webp",
+      "punch-arm.webp"
+    ]
+  },
+  {
+    "slug": "fold-count",
+    "tag": "kitefold-fold-count",
+    "name": "Fold Count",
+    "group": "Steppers",
+    "description": "A bounded 0\u20135 receipt fan expands and collapses as copies are added or removed.",
+    "art": [
+      "count-fan.webp",
+      "count-tab.webp"
+    ]
+  },
+  {
+    "slug": "receipt-copy",
+    "tag": "kitefold-receipt-copy",
+    "name": "Receipt Copy",
+    "group": "Actions",
+    "description": "A separate paper duplicate emerges only after the editable reference is really copied.",
+    "art": [
+      "receipt.webp",
+      "receipt-flap.webp"
+    ]
+  }
 ]
