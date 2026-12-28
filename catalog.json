@@ -1910,5 +1910,41 @@
       "value-clamp-grip.webp"
     ],
     "revision": "5fccdf2d48"
+  },
+  {
+    "slug": "travel-time-slot",
+    "tag": "kitefold-travel-time-slot",
+    "name": "Travel Time Slot",
+    "group": "Choices",
+    "description": "Select one available illustrated example time slot, choose duration and calculate the actual ending time.",
+    "art": [
+      "travel-slot-card.webp",
+      "travel-slot-ticket.webp"
+    ],
+    "revision": "9dec430ac7"
+  },
+  {
+    "slug": "letter-spacing",
+    "tag": "kitefold-letter-spacing",
+    "name": "Letter Spacing",
+    "group": "Ranges",
+    "description": "Adjust actual CSS letter spacing on editable sample text against an unspaced reference.",
+    "art": [
+      "letter-spacing-folio.webp",
+      "letter-spacing-caliper.webp"
+    ],
+    "revision": "0dc001ce9e"
+  },
+  {
+    "slug": "route-plotter",
+    "tag": "kitefold-route-plotter",
+    "name": "Route Plotter",
+    "group": "Navigation",
+    "description": "Choose actual local illustrated waypoints and draw the ordered route, with remove, reverse and clear.",
+    "art": [
+      "route-plotter-map.webp",
+      "route-plotter-pin.webp"
+    ],
+    "revision": "5428ff661e"
   }
 ]
