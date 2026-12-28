@@ -1189,5 +1189,41 @@
       "line-proof-tab.webp"
     ],
     "revision": "8d949e138b"
+  },
+  {
+    "slug": "three-line-clamp",
+    "tag": "kitefold-three-line-clamp",
+    "name": "Three-Line Clamp",
+    "group": "Disclosure",
+    "description": "Limit a real proof paragraph to one to four lines and reversibly expand the full text.",
+    "art": [
+      "clamp-proof.webp",
+      "clamp-corner.webp"
+    ],
+    "revision": "178864e283"
+  },
+  {
+    "slug": "ink-rgb-mixer",
+    "tag": "kitefold-ink-rgb-mixer",
+    "name": "Ink RGB Mixer",
+    "group": "Ranges",
+    "description": "Combine actual independent sRGB channels into a live hex color and swatch.",
+    "art": [
+      "rgb-ink-tray.webp",
+      "rgb-swatch-tag.webp"
+    ],
+    "revision": "ba5c725ce4"
+  },
+  {
+    "slug": "number-base-converter",
+    "tag": "kitefold-number-base-converter",
+    "name": "Number Base Converter",
+    "group": "Fields",
+    "description": "Convert a bounded whole integer between binary, octal, decimal and hexadecimal with strict validation.",
+    "art": [
+      "base-ledger.webp",
+      "base-arrow.webp"
+    ],
+    "revision": "9d27250819"
   }
 ]
