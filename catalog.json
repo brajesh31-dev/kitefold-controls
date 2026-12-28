@@ -1766,5 +1766,41 @@
       "sticky-list-tab.webp"
     ],
     "revision": "2880148004"
+  },
+  {
+    "slug": "stats-ledger",
+    "tag": "kitefold-stats-ledger",
+    "name": "Stats Ledger",
+    "group": "Fields",
+    "description": "Compute mean, median, minimum and maximum for a bounded list of real entered numbers.",
+    "art": [
+      "stats-ledger-book.webp",
+      "stats-ledger-clip.webp"
+    ],
+    "revision": "7241f13d80"
+  },
+  {
+    "slug": "table-selection-total",
+    "tag": "kitefold-table-selection-total",
+    "name": "Table Selection Total",
+    "group": "Choices",
+    "description": "Select actual sample table rows and sum the selected distances.",
+    "art": [
+      "table-selection-ledger.webp",
+      "table-selection-ticket.webp"
+    ],
+    "revision": "127c8fd01b"
+  },
+  {
+    "slug": "grayscale-proof",
+    "tag": "kitefold-grayscale-proof",
+    "name": "Grayscale Proof",
+    "group": "Ranges",
+    "description": "Adjust actual grayscale filter intensity on an original alpine lake print.",
+    "art": [
+      "grayscale-proof-print.webp",
+      "grayscale-proof-lens.webp"
+    ],
+    "revision": "67aca6b3c6"
   }
 ]
