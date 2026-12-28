@@ -899,5 +899,41 @@
       "sequence-arrow.webp"
     ],
     "revision": "2a50a16486"
+  },
+  {
+    "slug": "master-check",
+    "tag": "kitefold-master-check",
+    "name": "Master Check",
+    "group": "Choices",
+    "description": "Native tri-state select all controls three actual independent proof selections.",
+    "art": [
+      "master-checklist.webp",
+      "master-hinge.webp"
+    ],
+    "revision": "65ad81569b"
+  },
+  {
+    "slug": "ordinal-label",
+    "tag": "kitefold-ordinal-label",
+    "name": "Ordinal Label",
+    "group": "Fields",
+    "description": "Format English edition ordinals with actual Intl.PluralRules ordinal rules.",
+    "art": [
+      "ordinal-tag.webp",
+      "ordinal-marker.webp"
+    ],
+    "revision": "23d13eacb5"
+  },
+  {
+    "slug": "print-density",
+    "tag": "kitefold-print-density",
+    "name": "Print Density",
+    "group": "Ranges",
+    "description": "Convert actual pixel dimensions to print inches and centimeters at variable pixels per inch.",
+    "art": [
+      "density-scale.webp",
+      "density-knob.webp"
+    ],
+    "revision": "2586d1dd1a"
   }
 ]
