@@ -1622,5 +1622,41 @@
       "padding-axis-grip.webp"
     ],
     "revision": "a7edbad122"
+  },
+  {
+    "slug": "required-field-gate",
+    "tag": "kitefold-required-field-gate",
+    "name": "Required Field Gate",
+    "group": "Fields",
+    "description": "Change the actual required constraint on a local reference field based on a selected mode.",
+    "art": [
+      "required-field-label.webp",
+      "required-field-flag.webp"
+    ],
+    "revision": "ffaa8f01b2"
+  },
+  {
+    "slug": "exclusive-check",
+    "tag": "kitefold-exclusive-check",
+    "name": "Exclusive Check",
+    "group": "Choices",
+    "description": "Maintain a mutually exclusive None option alongside multiple actual checkboxes.",
+    "art": [
+      "exclusive-check-folio.webp",
+      "exclusive-check-mark.webp"
+    ],
+    "revision": "3f8adf78f5"
+  },
+  {
+    "slug": "middle-ellipsis",
+    "tag": "kitefold-middle-ellipsis",
+    "name": "Middle Ellipsis",
+    "group": "Fields",
+    "description": "Shorten the visible center of a sample label while retaining whole original input and prefix/suffix.",
+    "art": [
+      "middle-ellipsis-card.webp",
+      "middle-ellipsis-grip.webp"
+    ],
+    "revision": "d0d0dc289b"
   }
 ]
